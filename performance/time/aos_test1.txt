@@ -1,0 +1,15 @@
+# started on Mon Nov  3 02:57:26 2025
+
+
+ Performance counter stats for './out/build/default/aos/Release/render-aos assets/config1.txt assets/scene1.txt perf_results/time/out_aos_test1.ppm' (5 runs):
+
+            477,92 msec task-clock                       #    0,553 CPUs utilized            ( +-  0,44% )
+     1.586.485.373      cycles                           #    3,333 GHz                      ( +-  0,10% )
+     2.889.471.170      instructions                     #    1,82  insn per cycle           ( +-  0,01% )
+           117.151      cache-references                 #  246,102 K/sec                    ( +-  3,23% )
+            30.920      cache-misses                     #   24,740 % of all cache refs      ( +-  3,80% )
+       286.294.846      branch-instructions              #  601,427 M/sec                    ( +-  0,02% )
+         7.768.575      branch-misses                    #    2,71% of all branches          ( +-  0,01% )
+
+           0,86411 +- 0,00106 seconds time elapsed  ( +-  0,12% )
+

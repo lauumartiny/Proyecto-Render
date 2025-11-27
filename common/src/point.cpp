@@ -1,0 +1,4 @@
+/* point.cpp 
+
+Implementation file intentionally left empty
+ as all definitions are in point.hpp */

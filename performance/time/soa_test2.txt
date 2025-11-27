@@ -1,0 +1,15 @@
+# started on Mon Nov  3 02:57:59 2025
+
+
+ Performance counter stats for './out/build/default/soa/Release/render-soa assets/config2.txt assets/scene2.txt perf_results/time/out_soa_test2.ppm' (5 runs):
+
+          4.378,67 msec task-clock                       #    0,970 CPUs utilized            ( +-  0,05% )
+    14.826.015.085      cycles                           #    3,387 GHz                      ( +-  0,07% )
+    29.706.018.161      instructions                     #    2,00  insn per cycle           ( +-  0,00% )
+           112.534      cache-references                 #   25,711 K/sec                    ( +-  3,30% )
+            22.384      cache-misses                     #   17,886 % of all cache refs      ( +-  5,30% )
+     3.184.637.236      branch-instructions              #  727,599 M/sec                    ( +-  0,00% )
+        50.415.526      branch-misses                    #    1,58% of all branches          ( +-  0,01% )
+
+            4,5159 +- 0,0213 seconds time elapsed  ( +-  0,47% )
+
